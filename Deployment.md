@@ -21,7 +21,8 @@ Do the following steps to deploy on a Linux machine on Amazon AWS. The steps are
   * Change o6 app url
   * server.ssl.key-store-password
 
-* Import Content metadata to Mongo tables by creating the contentMetadat.xlsx and run the ContentMetadataImportScript class, with the correct name of the import file in application.properties.
+* Import Content metadata to Mongo tables by creating a content metadata xls file and run the ContentMetadataImportScript class, with the correct name of the import file in application.properties.
+  * To know format, [see here](https://github.com/opulencesix/Escalate/blob/master/docs/sampleMetadata.xlsx).
 * Create text indexes for MongoDB efficiency: db.contentMetadata.createIndex( { "$\*\*": "text" } )
 * Start _screen_ (so that session does not terminate on logout) and run:
   * Sudo java -jar <war file> --spring.config.location=<deployment application.properties>
